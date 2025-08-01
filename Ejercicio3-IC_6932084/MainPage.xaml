@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio3_IC_6932084.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Image 
+        Source="ejemplo_2.jpg" 
+        WidthRequest="200" 
+        HeightRequest="200" 
+        HorizontalOptions="Center" />
+        
+        <Label Text="Ingrese 5 calificaciones:" FontSize="20" />
+
+        <Entry x:Name="calificacion1" Placeholder="Calificacion 1" Keyboard="Numeric" />
+        <Entry x:Name="calificacion2" Placeholder="Calificacion 2" Keyboard="Numeric" />
+        <Entry x:Name="calificacion3" Placeholder="Calificacion 3" Keyboard="Numeric" />
+        <Entry x:Name="calificacion4" Placeholder="Calificacion 4" Keyboard="Numeric" />
+        <Entry x:Name="calificacion5" Placeholder="Calificacion 5" Keyboard="Numeric" />
+
+        <Button Text="Calcular Promedio" Clicked="Button_Clicked" />
+
+        <Label x:Name="resultadoLabel" FontSize="18" TextColor="White" />
+    </VerticalStackLayout>
+
+
+</ContentPage>
